@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiger Reserve Safari Guide - शक्ति ईवेंट्स</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">🐅 Tiger Reserve Safari Guide</div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#kanha" class="nav-link" data-section="kanha">Kanha</a>
+                <a href="#pench" class="nav-link" data-section="pench">Pench</a>
+                <a href="#panna" class="nav-link" data-section="panna">Panna</a>
+                <a href="#satpura" class="nav-link" data-section="satpura">Satpura</a>
+                <a href="#bandhavgarh" class="nav-link" data-section="bandhavgarh">Bandhavgarh</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- HOME SECTION -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h1>🐯 Tiger Reserve Safari Information</h1>
+                    <p class="subtitle">Complete Guide for Staff & Guests</p>
+                    <p class="intro-text">शक्ति ईवेंट्स के लिए Tiger Reserve Safari की विस्तृत जानकारी</p>
+                </div>
+                <div class="reserves-grid">
+                    <div class="reserve-card" onclick="navigateTo('kanha')">
+                        <h3>🟢 Kanha Tiger Reserve</h3>
+                        <p>3 Gates | 4 Core Zones | Buffer Zones</p>
+                        <button>View Details</button>
+                    </div>
+                    <div class="reserve-card" onclick="navigateTo('pench')">
+                        <h3>🐅 Pench Tiger Reserve</h3>
+                        <p>MP & MH | Multiple Gates | Core & Buffer</p>
+                        <button>View Details</button>
+                    </div>
+                    <div class="reserve-card" onclick="navigateTo('panna')">
+                        <h3>🐆 Panna Tiger Reserve</h3>
+                        <p>3 Core Gates | 2 Buffer Zones</p>
+                        <button>View Details</button>
+                    </div>
+                    <div class="reserve-card" onclick="navigateTo('satpura')">
+                        <h3>🌿 Satpura Tiger Reserve</h3>
+                        <p>3 Sides | Night Safari | Core & Buffer</p>
+                        <button>View Details</button>
+                    </div>
+                    <div class="reserve-card" onclick="navigateTo('bandhavgarh')">
+                        <h3>🏔️ Bandhavgarh Tiger Reserve</h3>
+                        <p>3 Core + 3 Buffer | Single Entry Point</p>
+                        <button>View Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KANHA SECTION -->
+        <section id="kanha" class="section">
+            <div class="container">
+                <h1>🟢 Kanha Tiger Reserve – सफारी गेट एवं ज़ोन सिस्टम</h1>
+                
+                <div class="important-box">
+                    <h3>⚠️ महत्वपूर्ण नियम</h3>
+                    <ul>
+                        <li>कान्हा में सफारी ज़ोन के नाम से नहीं, बल्कि ENTRY GATE के आधार पर होती है</li>
+                        <li>हर गेट से निश्चित Core और Buffer ज़ोन में ही सफारी कराई जाती है</li>
+                        <li>गेट और ज़ोन का कन्फ्यूज़न बिल्कुल न करें</li>
+                        <li>गेस्ट के होटल की लोकेशन देखकर गेट सजेस्ट करें</li>
+                    </ul>
+                </div>
+
+                <!-- KHATIA GATE -->
+                <div class="gate-card">
+                    <h2>🔸 KHATIA GATE – मुख्य (Main) सफारी एंट्री पॉइंट</h2>
+                    <div class="gate-info">
+                        <div class="zone-info">
+                            <h3>✅ Core Zone Safari</h3>
+                            <p>खटिया गेट से सभी 4 Core Zones में सफारी कराई जाती है:</p>
+                            <ul>
+                                <li>1️⃣ कान्हा कोर</li>
+                                <li>2️⃣ किसली कोर</li>
+                                <li>3️⃣ मुक्की कोर</li>
+                                <li>4️⃣ सरही कोर</li>
+                            </ul>
+                        </div>
+                        <div class="zone-info">
+                            <h3>✅ Buffer Zone Safari</h3>
+                            <p>खटिया बफर ज़ोन</p>
+                        </div>
+                    </div>
+                    <div class="map-section">
+                        <p>📍 <strong>Google Map (Khatia Gate):</strong></p>
+                        <a href="https://maps.app.goo.gl/im1iUG2jMkapEg429" target="_blank" class="map-link">View on Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- MUKKI GATE -->
+                <div class="gate-card">
+                    <h2>🔸 MUKKI GATE – सफारी विवरण</h2>
+                    <div class="gate-info">
+                        <div class="zone-info">
+                            <h3>✅ Core Zone Safari</h3>
+                            <p>मुक्की गेट से 3 Core Zones में सफारी होती है:</p>
+                            <ul>
+                                <li>1️⃣ कान्हा कोर</li>
+                                <li>2️⃣ किसली कोर</li>
+                                <li>3️⃣ मुक्की कोर</li>
+                            </ul>
+                            <p class="warning">⚠️ नोट: मुक्की गेट से सरही कोर की सफारी नहीं होती।</p>
+                        </div>
+                        <div class="zone-info">
+                            <h3>✅ Buffer Zone Safari</h3>
+                            <p>खापा बफर ज़ोन</p>
+                        </div>
+                    </div>
+                    <div class="map-section">
+                        <p>📍 <strong>Google Map (Mukki Gate):</strong></p>
+                        <a href="https://maps.app.goo.gl/EMv7aMaKxCp8Mxuf8" target="_blank" class="map-link">View on Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- SARHI GATE -->
+                <div class="gate-card">
+                    <h2>🔸 SARHI GATE – सफारी विवरण</h2>
+                    <div class="gate-info">
+                        <div class="zone-info">
+                            <h3>✅ Core Zone Safari</h3>
+                            <p>सरही गेट से केवल 1 Core Zone में सफारी होती है:</p>
+                            <ul>
+                                <li>1️⃣ सरही कोर</li>
+                            </ul>
+                        </div>
+                        <div class="zone-info">
+                            <h3>✅ Buffer Zone Safari</h3>
+                            <p>सिजोरा बफर ज़ोन</p>
+                            <p class="warning">⚠️ महत्वपूर्ण: सरही गेट = सरही कोर + सिजोरा बफर (सिर्फ यही)</p>
+                        </div>
+                    </div>
+                    <div class="map-section">
+                        <p>📍 <strong>Google Map (Sarhi Gate):</strong></p>
+                        <a href="https://maps.app.goo.gl/yEkAGdwUAP7yhh7MA" target="_blank" class="map-link">View on Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PENCH SECTION -->
+        <section id="pench" class="section">
+            <div class="container">
+                <h1>🐅 Pench Tiger Reserve – Safari Awareness Notes</h1>
+                
+                <div class="important-box">
+                    <h3>⚠️ महत्वपूर्ण जानकारी</h3>
+                    <ul>
+                        <li>पेंच टाइगर रिज़र्व दो राज्यों में फैला हुआ है – मध्य प्रदेश (MP) और महाराष्ट्र (MH)</li>
+                        <li>दोनों राज्यों में अलग-अलग Core और Buffer Safari Gates हैं</li>
+                        <li>पेंच में सफारी राज्य (MP / MH) के अनुसार बदलती है</li>
+                        <li>गेस्ट का होटल MP side या MH side – पहले confirm करें</li>
+                    </ul>
+                </div>
+
+                <!-- STATE WISE DIFFERENCE -->
+                <div class="state-comparison">
+                    <div class="state-card">
+                        <h3>🔹 Pench (Madhya Pradesh)</h3>
+                        <ul>
+                            <li>3 Core Zones</li>
+                            <li>3 Buffer Zones</li>
+                            <li>Important for bookings</li>
+                        </ul>
+                    </div>
+                    <div class="state-card">
+                        <h3>🔹 Pench (Maharashtra)</h3>
+                        <ul>
+                            <li>4 Core Zones</li>
+                            <li>Buffer zones की अलग से कोई विशेष डिमांड नहीं</li>
+                            <li>Plus Conservation Reserve</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2>🟢 PENCH (MADHYA PRADESH) – CORE ZONES</h2>
+                
+                <div class="gate-card">
+                    <h3>🔸 Turiya Core Safari Gate</h3>
+                    <p>📍 Location: Pench (MP)</p>
+                    <a href="https://maps.app.goo.gl/L6kUxe7nKASwUEuX6" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Karmajhiri Core Safari Gate</h3>
+                    <p>📍 Location: Pench (MP)</p>
+                    <a href="https://maps.app.goo.gl/Rx5ebDxuioJvv5My5" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Jamtara Core Safari Gate</h3>
+                    <p>📍 Location: Pench (MP)</p>
+                    <a href="https://maps.app.goo.gl/SKnmRF3qkPvojJid8" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <h2>🟢 PENCH (MADHYA PRADESH) – BUFFER ZONES</h2>
+                
+                <div class="gate-card">
+                    <h3>🔸 Khawasa Buffer Zone</h3>
+                    <ul>
+                        <li>80 km from Nagpur</li>
+                        <li>50 km from Seoni</li>
+                        <li>Near Turiya Gate</li>
+                    </ul>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Teliya Buffer Zone</h3>
+                    <ul>
+                        <li>80 km from Nagpur</li>
+                        <li>50 km from Seoni</li>
+                        <li>Near Turiya Gate</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/K2sd7HuPDAnKfTpFA" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Rokhad Buffer Gate</h3>
+                    <ul>
+                        <li>25 km from Seoni</li>
+                        <li>30 km from Turiya Gate</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/LesT5M18pzXYqLCB6" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <h2>🟢 PENCH (MAHARASHTRA) – CORE ZONES</h2>
+                
+                <div class="gate-card">
+                    <h3>🔸 Khursapar Core Safari Gate</h3>
+                    <ul>
+                        <li>10 km from Turiya Gate (MP)</li>
+                        <li>29 km from Sillari Gate</li>
+                        <li>80 km from Nagpur</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/uWVXdh6Mox93asYG9" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Sillari Core Safari Gate</h3>
+                    <ul>
+                        <li>40 km from Turiya Gate</li>
+                        <li>65 km from Nagpur</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/YYiPLGXUy8aGMQEy8" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Chorbahuli Core Safari Gate</h3>
+                    <ul>
+                        <li>50 km from Nagpur</li>
+                        <li>20 km from Sillari Gate</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/kbPug1SAHEav1Z6X9" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Khubala Core Safari Gate</h3>
+                    <ul>
+                        <li>24 km from Saoner</li>
+                        <li>50 km from Nagpur</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/qj84haKNn2BjiyLb7" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <h2>🐆 SPECIAL CONSERVATION RESERVE (MH)</h2>
+                
+                <div class="gate-card">
+                    <h3>🔸 The Mogarkasa–Mangarli Conservation Reserve</h3>
+                    <ul>
+                        <li>पेंच (महाराष्ट्र) में स्थित</li>
+                        <li>Ramtek के पास</li>
+                        <li>Black Panther sighting के लिए प्रसिद्ध</li>
+                    </ul>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 Mogarkasa Safari Gate</h3>
+                    <ul>
+                        <li>25 km from Sillari Gate</li>
+                        <li>51 km from Turiya Gate</li>
+                        <li>76 km from Nagpur</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/j2eyz3dAkmrfCmED7" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANNA SECTION -->
+        <section id="panna" class="section">
+            <div class="container">
+                <h1>🐅 Panna Tiger Reserve – सफारी ज़ोन विवरण</h1>
+                
+                <div class="important-box">
+                    <h3>⚠️ महत्वपूर्ण जानकारी</h3>
+                    <ul>
+                        <li>कुल 3 Core एंट्री गेट हैं</li>
+                        <li>कोर ज़ोन के 3 एंट्री गेट होने के बावजूद, कोर सफारी केवल एक ही कॉमन कोर ज़ोन में कराई जाती है</li>
+                        <li>गेट बदलने का मतलब अलग-अलग कोर एरिया नहीं होता</li>
+                    </ul>
+                </div>
+
+                <h2>🐅 CORE ZONE</h2>
+                <p>कुल 3 एंट्री गेट:</p>
+                <ul>
+                    <li>1️⃣ मडला कोर गेट</li>
+                    <li>2️⃣ हिनौता कोर गेट</li>
+                    <li>3️⃣ अकोला कोर गेट</li>
+                </ul>
+
+                <h2>🌿 BUFFER ZONE</h2>
+                <p>कुल 2 बफर ज़ोन:</p>
+                <ul>
+                    <li>1️⃣ अकोला बफर ज़ोन ⭐ <strong>(BEST BUFFER ZONE)</strong></li>
+                    <li>2️⃣ जिन्ना बफर ज़ोन</li>
+                </ul>
+                <p>✔️ बफर ज़ोन में सफारी के लिए अकोला बफर ज़ोन सबसे बेहतर विकल्प माना जाता है।</p>
+
+                <h2>📍 Gate-wise दूरी एवं लोकेशन</h2>
+
+                <div class="gate-card">
+                    <h3>🔸 मडला कोर गेट</h3>
+                    <ul>
+                        <li>खजुराहो से – 24 किमी</li>
+                        <li>पन्ना से – 20 किमी</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/rux53Gd51HN9QS8PA" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 हिनौता कोर गेट (Manor Hinota Entry)</h3>
+                    <ul>
+                        <li>पन्ना से – 5 किमी</li>
+                        <li>मडला गेट से – 15 किमी</li>
+                        <li>खजुराहो से – 39 किमी</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/fNCEd7xuoPYGawJRA" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 अकोला कोर गेट</h3>
+                    <ul>
+                        <li>पन्ना से – 14 किमी</li>
+                        <li>मडला गेट से – 32 किमी</li>
+                        <li>खजुराहो से – 55 किमी</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/XqY7ATeBL5sekzgb8" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card buffer-highlight">
+                    <h3>🔸 अकोला बफर गेट ⭐ (BEST BUFFER)</h3>
+                    <ul>
+                        <li>पन्ना से – 14 किमी</li>
+                        <li>मडला गेट से – 32 किमी</li>
+                        <li>खजुराहो से – 55 किमी</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/g8QST9ZeApdHwWmQA" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🔸 जिन्ना बफर गेट</h3>
+                    <ul>
+                        <li>खजुराहो से – 24 किमी</li>
+                    </ul>
+                    <a href="https://maps.app.goo.gl/cu4Mz8hinDQ9nDFb7" target="_blank" class="map-link">View on Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SATPURA SECTION -->
+        <section id="satpura" class="section">
+            <div class="container">
+                <h1>🐅 Satpura Tiger Reserve – Updated Staff Training Guide</h1>
+                <p class="subtitle">Gate-Side Logic & Night Safari Rules</p>
+                
+                <div class="important-box">
+                    <h3>⚠️ महत्वपूर्ण निर्देश</h3>
+                    <p>सतपुड़ा में बुकिंग करते समय Gate Side का ध्यान रखना सबसे जरूरी है ताकि गेस्ट गलत लोकेशन पर न पहुँच जाए।</p>
+                </div>
+
+                <h2>📍 SIDE 1: MADHAI GATE SIDE</h2>
+                <p><em>(Madhai के रिसॉर्ट्स या Bison Resort में रुकने वालों के लिए)</em></p>
+                
+                <div class="gate-card">
+                    <h3>Day Safari (कोर और बफर):</h3>
+                    <ul>
+                        <li>Madhai Core: (नदी पार करनी होती है)</li>
+                        <li>Parsapani Buffer: (Madhai के पास)</li>
+                        <li>Jamanidev Buffer: (Madhai के पास)</li>
+                    </ul>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🌙 Night Safari (Madhai Side):</h3>
+                    <ul>
+                        <li>Madhai Night Safari: शाम को इसी गेट से शुरू होती है।</li>
+                    </ul>
+                </div>
+
+                <div class="distance-box">
+                    <h3>दूरी (Distances):</h3>
+                    <ul>
+                        <li>Pipariya: 30 km</li>
+                        <li>Itarsi: 66 km</li>
+                        <li>Pachmarhi: 80 km</li>
+                    </ul>
+                </div>
+
+                <h2>📍 SIDE 2: BHEEMKUND GATE SIDE</h2>
+                <p><em>(इटारसी की तरफ से आने वालों के लिए)</em></p>
+                
+                <div class="gate-card">
+                    <h3>Day Safari:</h3>
+                    <ul>
+                        <li>Churna Core</li>
+                        <li>Mallupura Core</li>
+                        <li>Kapil Dhara Buffer</li>
+                    </ul>
+                </div>
+
+                <div class="distance-box">
+                    <h3>दूरी (Distances):</h3>
+                    <ul>
+                        <li>Itarsi: 59 km</li>
+                        <li>Madhai से: 120 km (Madhai से यहाँ आने की गलती न करें)</li>
+                    </ul>
+                </div>
+
+                <h2>📍 SIDE 3: PACHMARHI SIDE</h2>
+                <p><em>(पचमढ़ी शहर में रुकने वाले गेस्ट्स के लिए)</em></p>
+                
+                <div class="gate-card">
+                    <h3>Day Safari:</h3>
+                    <ul>
+                        <li>Panarpani Core: (शहर से 8 km दूर)</li>
+                        <li>Bargondi Buffer: (शहर से 30 km दूर - मटकुली के पास)</li>
+                    </ul>
+                </div>
+
+                <div class="gate-card">
+                    <h3>🌙 Night Safari (Pachmarhi Side):</h3>
+                    <ul>
+                        <li>Bargondi Night Safari: पचमढ़ी में रुकने वाले गेस्ट्स के लिए यही नाइट सफारी का विकल्प है।</li>
+                    </ul>
+                </div>
+
+                <div class="important-box">
+                    <h3>⚠️ VERY IMPORTANT INSTRUCTIONS FOR STAFF</h3>
+                    <ul>
+                        <li><strong>Night Safari Locations:</strong> पचमढ़ी में रुकने वालों को Bargondi की नाइट सफारी दें और मढई में रुकने वालों को Madhai की। इन दोनों के बीच 2 घंटे का रास्ता है।</li>
+                        <li><strong>River Crossing:</strong> मढई कोर के लिए नदी पार करने की जानकारी गेस्ट को पहले ही दे दें।</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANDHAVGARH SECTION -->
+        <section id="bandhavgarh" class="section">
+            <div class="container">
+                <h1>📌 Bandhavgarh Tiger Reserve – SAFARI INFO</h1>
+                
+                <div class="important-box">
+                    <h3>⚠️ MOST IMPORTANT RULE</h3>
+                    <p><strong>Bandhavgarh में Core हो या Buffer – सभी safari एक ही जगह से conduct होती हैं</strong></p>
+                    <p><strong>➡️ TALA BOOKING / ENTRY COUNTER से ही</strong></p>
+                    <p>Guest को अलग-अलग gate या location में confuse नहीं करना है.</p>
+                </div>
+
+                <h2>🐅 CORE ZONE + BUFFER ZONE INFORMATION</h2>
+                
+                <div class="gate-card">
+                    <h3>✔️ Core Zones (3 Total):</h3>
+                    <ul>
+                        <li>Tala Core</li>
+                        <li>Magadhi Core</li>
+                        <li>Khitauli Core</li>
+                    </ul>
+                </div>
+
+                <div class="gate-card">
+                    <h3>✔️ Buffer Zone (केवल Dhamokhar):</h3>
+                    <ul>
+                        <li>Dhamokhar Buffer Zone (only)</li>
+                    </ul>
+                </div>
+
+                <div class="important-box">
+                    <h3>✔️ Key Points for Staff:</h3>
+                    <ul>
+                        <li>✔️ Core & Buffer दोनों की entry same (Tala Counter)</li>
+                        <li>✔️ Sirf Dhamokhar Buffer ki booking hoti hai</li>
+                        <li>✔️ हमेशा Tala Entry Counter से ही guide assign करें</li>
+                        <li>✔️ Wrong info = guest problem</li>
+                    </ul>
+                </div>
+
+                <h2>📍 Safari Location (Core + Dhamokhar Buffer – Same Point):</h2>
+                <a href="https://maps.app.goo.gl/taPs4QxaV3qHeuhU8" target="_blank" class="map-link">View on Google Maps</a>
+
+                <h2>📍 Distance Guide (Guest Handling):</h2>
+                <div class="distance-box">
+                    <ul>
+                        <li>Umaria – 30 km</li>
+                        <li>Katni – 95 km</li>
+                        <li>Jabalpur – 191 km</li>
+                        <li>Maihar – approx 160 km</li>
+                    </ul>
+                </div>
+
+                <h2>🎯 Goal for Staff:</h2>
+                <p class="subtitle">Har staff member ko Bandhavgarh safari system clear hona chahiye.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 शक्ति ईवेंट्स - Tiger Reserve Safari Guide</p>
+            <p>All information is for staff training and guest assistance purposes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
